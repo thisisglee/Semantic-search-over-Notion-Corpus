@@ -123,3 +123,4 @@ websocket-client==1.8.0
 widgetsnbextension==4.0.14
 zipp==3.23.0
 zstandard==0.24.0
+numpy
